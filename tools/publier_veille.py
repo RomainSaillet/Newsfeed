@@ -38,7 +38,7 @@ if "<body" not in page:
             + head + "</head>\n<body>\n" + sep + body + "\n</body>\n</html>\n")
 
 # 2. Lien vers le flux quotidien
-nav = '<a class="src" href="../" style="margin-right:6px">← Flux quotidien</a>'
+nav = '<a class="src" href="../" style="margin-right:6px;white-space:nowrap">← Flux</a>'
 if nav not in page:
     page = page.replace('<div class="ctl">', '<div class="ctl">\n      ' + nav, 1)
 
