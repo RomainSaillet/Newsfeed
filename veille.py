@@ -910,7 +910,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <header>
   <div class="header-inner">
     <span class="logo">Veille Éditoriale</span>
-    <span class="header-date">{{ generated_at }}</span>
+    <span class="header-date"><a href="veille/" style="color:var(--accent);text-decoration:none;margin-right:1rem">Content · Prod · Social →</a>{{ generated_at }}</span>
   </div>
 </header>
 
