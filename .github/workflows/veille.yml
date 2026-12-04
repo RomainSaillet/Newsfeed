@@ -1,12 +1,9 @@
 name: Veille Éditoriale
 
 on:
-  schedule:
-    - cron: "3 6 * * *"   # 7h heure de Paris (hiver) / 8h (été)
-    - cron: "3 13 * * *"  # 14h heure de Paris (hiver) / 15h (été)
-  workflow_dispatch:        # bouton "Run" manuel dans GitHub
-  push:
-    branches: [main]        # redéploie à chaque push
+  # Arrêté le 2026-12-04 à la demande de Romain (plus d'appels API) :
+  # le site est désormais servi depuis RomainSaillet/mantu-news.
+  workflow_dispatch:        # lancement manuel uniquement
 
 # Un seul déploiement à la fois : les exécutions suivantes attendent leur tour
 concurrency:
