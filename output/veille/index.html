@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Veille éditoriale Content, Production et Social media.">
+<title>Veille Content Production Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a press review the comms team reads and projects every other Friday
+   IDEA a weekly leader page: red tab, ruled columns, headline-first items
+   PICTURE the fortnight as a ruled day strip, each news a dot coloured by theme, sized by impact
+   COLOUR white ground, ink #121212, red tab #e3120b, themes slate blue / amber / green
+   TYPE Source Serif 4 display + Inter text
+   LAYOUT laptop: title row, then 2/3 "à retenir" + 1/3 figures and actions, strip full width, then filtered list; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef1f2);--mute:light-dark(#5b6168,#9aa6ad);--rule:light-dark(#d9dde0,#2a363d);--panel:light-dark(#e3ecf0,#18242b);--red:light-dark(#e3120b,#ff5a4f);--content:light-dark(#2e6f8e,#6fb3d4);--production:light-dark(#a86400,#f0a63a);--social:light-dark(#1e7f5c,#4cc596)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:700}
+h2{font-size:26px;font-weight:600}
+h3{font-size:20px;font-weight:600}
+a{color:inherit}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 10px;margin-bottom:14px}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:18px}
+.meta{color:var(--mute);margin-top:8px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select,input[type=search]{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px}
+button{font:inherit;font-size:15px;cursor:pointer;border-radius:4px}
+.btn{background:var(--ink);color:var(--bg);border:0;padding:10px 16px;font-weight:600;min-height:44px}
+.btn:hover{opacity:.85}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0 40px;margin-top:24px}
+.lead h2{margin-bottom:6px;font-size:16px;font-family:Inter,sans-serif;letter-spacing:0;color:var(--red)}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--rule);padding-top:14px}
+.big article{border-left:1px solid var(--rule);padding-left:16px}
+.big article:first-child{border-left:0;padding-left:0}
+.big h3{font-size:22px;margin:6px 0 8px}
+.big p{margin:0 0 8px;font-size:15px}
+.tag{font-size:13px;font-weight:600}
+.tag.content{color:var(--content)}.tag.production{color:var(--production)}.tag.social{color:var(--social)}
+.side{background:var(--panel);padding:18px 20px}
+.counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.counts div{border-top:4px solid}
+.counts b{display:block;font:700 34px/1.1 "Source Serif 4",serif}
+.counts span{font-size:13px}
+.side h2{font-size:18px;margin:4px 0 8px}
+.side ol{margin:0;padding-left:20px;font-size:15px}
+.side li{margin-bottom:8px}
+.strip{margin-top:28px}
+.strip .hd{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.fig{position:relative;height:150px;margin-top:8px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:2px solid var(--ink);padding-top:16px}
+.chip{border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:8px 14px;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters input{flex:1 1 220px}
+.sec{margin-top:28px}
+.sec>h2{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:6px}
+.sec>h2 small{font:500 14px Inter,sans-serif;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.card{border-bottom:1px solid var(--rule);padding:16px 0;scroll-margin-top:20px}
+.card.flash{background:color-mix(in srgb,var(--red) 10%,transparent)}
+.card .row{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute);align-items:center}
+.card h3{margin:6px 0}
+.card p{margin:0 0 8px;font-size:15px}
+.angle{border-left:3px solid var(--red);padding-left:10px;font-size:15px}
+.angle b{font-weight:600}
+.dots{letter-spacing:2px;color:var(--red);white-space:nowrap}
+.src{font-size:13px;color:var(--mute)}
+.empty{color:var(--mute);padding:24px 0}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
+/* présentation */
+#deck{position:fixed;inset:0;background:var(--bg);z-index:10;display:flex;flex-direction:column}
+.deckbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(3vw,16px);padding-top:calc(10px + env(safe-area-inset-top,0px));border-bottom:1px solid var(--rule);font-size:14px}
+.deckbar .ctl button{background:var(--bg);color:var(--ink);border:1px solid var(--rule);min-width:44px;min-height:40px}
+.slides{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;padding:clamp(24px,4vw,56px) max(6vw,16px)}
+.slide h2{font-size:clamp(30px,4vw,52px);font-weight:700;margin:6px 0 24px;max-width:22ch}
+.slide .lst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;max-width:1300px}
+.slide .lst div{border-top:2px solid var(--ink);padding-top:10px}
+.slide .lst h3{font-size:clamp(20px,1.8vw,26px);margin-bottom:6px}
+.slide .lst p{margin:0;font-size:clamp(15px,1.25vw,18px);color:var(--mute)}
+.cover{display:flex;flex-direction:column;justify-content:center}
+.cover h2{font-size:clamp(40px,6vw,84px);max-width:16ch}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.side{margin-top:24px}.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.big{grid-template-columns:minmax(0,1fr)}.big article{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:12px}.big article:first-child{border-top:0}.slide .lst{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <span class="tab">Veille éditoriale</span>
+      <h1>Content, Production, Social : la veille</h1>
+      <div class="meta" id="meta">Chargement de l'édition…</div>
+    </div>
+    <div class="ctl">
+      <a class="src" href="../" style="margin-right:6px">← Flux quotidien</a>
+      <label for="ed" class="src">Édition</label>
+      <select id="ed"></select>
+      <button class="btn" id="present">Mode présentation</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <section class="lead">
+      <h2>Les trois à retenir</h2>
+      <div class="big" id="big"></div>
+    </section>
+    <aside class="side">
+      <div class="counts" id="counts"></div>
+      <h2>À faire d'ici la prochaine édition</h2>
+      <ol id="actions"></ol>
+    </aside>
+  </div>
+
+  <section class="strip">
+    <div class="hd">
+      <h2 style="font-size:20px">La période en un coup d'œil</h2>
+      <div class="legend"><span><i style="background:var(--content)"></i>Content</span><span><i style="background:var(--production)"></i>Production</span><span><i style="background:var(--social)"></i>Social media</span><span>Taille du point = importance</span></div>
+    </div>
+    <div class="fig" id="fig"></div>
+  </section>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <div class="filters" id="filters">
+    <button class="chip" data-t="all" aria-pressed="true">Tout</button>
+    <button class="chip" data-t="content" aria-pressed="false">Content</button>
+    <button class="chip" data-t="production" aria-pressed="false">Production</button>
+    <button class="chip" data-t="social" aria-pressed="false">Social media</button>
+    <button class="chip" id="ess" aria-pressed="false">Essentiel seulement</button>
+    <input type="search" id="q" placeholder="Rechercher (LinkedIn, IA, podcast…)">
+  </div>
+  <div id="list"></div>
+</div></div>
+
+<footer class="band"><div class="wrap">Sources en lien sur chaque actu. Les chiffres sont ceux publiés par les sources citées ; ceux marqués « non vérifié » ou « source secondaire » sont à manier avec prudence. Une nouvelle édition arrive chaque matin en semaine, et une synthèse de quinzaine (★) la veille de chaque présentation.</div></footer>
+
+<div id="deck" hidden>
+  <div class="deckbar"><span id="dk">1 / 1</span><div class="ctl"><button id="prev" aria-label="Diapo précédente">←</button><button id="next" aria-label="Diapo suivante">→</button><button id="close">Fermer</button></div></div>
+  <div class="slides" id="slides"></div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TH={content:'Content',production:'Production',social:'Social media'};
+const MOIS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c||1)};
+const fd=s=>{const p=s.split('-');return p.length<3?MOIS[+p[1]-1]+' '+p[0]:(+p[2])+' '+MOIS[+p[1]-1]};
+let EDS=[],ED=null,theme='all',ess=false,q='';
+
+function itemHTML(it){
+  return `<article class="card" id="it-${esc(it.id)}"><div class="row"><span class="tag ${esc(it.theme)}">${esc(TH[it.theme])} · ${esc(it.rub)}</span><span>${esc(fd(it.date))}</span><span class="dots" title="Importance">${'●'.repeat(it.impact)}${'○'.repeat(3-it.impact)}</span></div>
+  <h3>${esc(it.titre)}</h3><p>${esc(it.resume)}</p><p class="angle"><b>Pour nous :</b> ${esc(it.angle)}</p>
+  <a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">Source : ${esc(it.source)} ↗</a></article>`;
+}
+function byId(id){return ED.items.find(i=>i.id===id)}
+
+function render(){
+  const e=ED;
+  $('#meta').textContent=`${e.titre} · du ${fd(e.debut)} au ${fd(e.fin)} · ${e.items.length} actus${e.note?' · '+e.note:''}`;
+  $('#big').innerHTML=e.top.map(byId).filter(Boolean).map(it=>`<article><span class="tag ${esc(it.theme)}">${esc(TH[it.theme])} · ${esc(it.rub)}</span><h3><a href="#it-${esc(it.id)}" data-go="${esc(it.id)}" style="text-decoration:none">${esc(it.titre)}</a></h3><p>${esc(it.resume)}</p><p class="angle">${esc(it.angle)}</p></article>`).join('');
+  $('#counts').innerHTML=Object.keys(TH).map(t=>`<div style="border-color:var(--${t})"><b>${e.items.filter(i=>i.theme===t).length}</b><span>${TH[t]}</span></div>`).join('');
+  $('#actions').innerHTML=(e.actions||[]).map(a=>`<li>${esc(a.txt)}${a.lien?` <a href="#it-${esc(a.lien)}" data-go="${esc(a.lien)}">Voir</a>`:''}</li>`).join('');
+  list();draw();
+}
+function list(){
+  const k=q.toLowerCase();
+  const its=ED.items.filter(i=>(theme==='all'||i.theme===theme)&&(!ess||i.impact>=2)&&(!k||(i.titre+i.resume+i.rub+i.angle+i.source).toLowerCase().includes(k)));
+  const order=['content','production','social'].filter(t=>theme==='all'||t===theme);
+  const html=order.map(t=>{
+    const g=its.filter(i=>i.theme===t).sort((a,b)=>b.impact-a.impact||b.date.localeCompare(a.date));
+    if(!g.length)return'';
+    return `<section class="sec"><h2>${TH[t]} <small>${g.length} actu${g.length>1?'s':''}</small></h2><div class="cards">${g.map(itemHTML).join('')}</div></section>`;
+  }).join('');
+  $('#list').innerHTML=html||'<p class="empty">Aucune actu ne correspond à ces filtres.</p>';
+}
+const fig=$('#fig');
+function draw(){
+  if(!ED)return;
+  const W=fig.clientWidth,H=fig.clientHeight,m={l:8,r:8,t:12,b:28};
+  const d0=pd(ED.debut),d1=pd(ED.fin),days=Math.round((d1-d0)/864e5)+1;
+  const cw=(W-m.l-m.r)/days;
+  const x=d=>m.l+(Math.round((d-d0)/864e5)+.5)*cw;
+  const stack={};let s='';
+  const step=W<520?7:(cw<22?7:2);
+  for(let i=0;i<days;i++){const d=new Date(d0);d.setDate(d.getDate()+i);const wk=d.getDay()===0||d.getDay()===6;
+    if(wk)s+=`<rect x="${m.l+i*cw}" y="${m.t}" width="${cw}" height="${H-m.t-m.b}" fill="var(--panel)" opacity=".6"/>`;
+    if(i%step===0)s+=`<text x="${m.l+(i+.5)*cw}" y="${H-8}" font-size="13" text-anchor="middle" fill="var(--mute)">${d.getDate()} ${MOIS[d.getMonth()]}</text>`;}
+  s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="var(--ink)"/>`;
+  const dated=ED.items.filter(i=>i.date.split('-').length===3).sort((a,b)=>b.impact-a.impact);
+  dated.forEach(i=>{const k=i.date;stack[k]=(stack[k]||0);const r=3+i.impact*2.4;const cx=x(pd(k));const cy=H-m.b-8-r-stack[k];stack[k]+=r*2+3;
+    s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="var(--${i.theme})" stroke="var(--bg)" stroke-width="1.5" data-go="${esc(i.id)}" style="cursor:pointer"><title>${esc(fd(i.date)+' · '+i.titre)}</title></circle>`;});
+  const nd=ED.items.length-dated.length;
+  if(nd)s+=`<text x="${W-m.r}" y="${m.t+4}" font-size="13" text-anchor="end" fill="var(--mute)">+ ${nd} actus datées du mois seulement</text>`;
+  fig.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+
+document.addEventListener('click',ev=>{
+  const g=ev.target.closest('[data-go]');if(!g)return;ev.preventDefault();
+  if(theme!=='all'||ess||q){theme='all';ess=false;q='';$('#q').value='';syncChips();list();}
+  const el=document.getElementById('it-'+g.dataset.go);if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);
+});
+function syncChips(){document.querySelectorAll('.chip[data-t]').forEach(c=>c.setAttribute('aria-pressed',c.dataset.t===theme));$('#ess').setAttribute('aria-pressed',ess)}
+$('#filters').addEventListener('click',ev=>{const c=ev.target.closest('.chip');if(!c)return;if(c.id==='ess')ess=!ess;else theme=c.dataset.t;syncChips();list();});
+$('#q').addEventListener('input',ev=>{q=ev.target.value;list();});
+$('#ed').addEventListener('change',ev=>{ED=EDS.find(e=>e.id===ev.target.value);render();});
+
+/* présentation */
+function slides(){
+  const e=ED,top=e.top.map(byId).filter(Boolean);
+  const pick=(f,n)=>e.items.filter(f).sort((a,b)=>b.impact-a.impact||b.date.localeCompare(a.date)).slice(0,n);
+  const block=(label,its)=>its.length?`<section class="slide"><span class="tab">${esc(label)}</span><h2>${esc(its[0].titre)}</h2><div class="lst">${its.map(i=>`<div><span class="tag ${esc(i.theme)}">${esc(i.rub)} · ${esc(fd(i.date))}</span><h3>${esc(i.titre)}</h3><p>${esc(i.angle)}</p></div>`).join('')}</div></section>`:'';
+  return [
+    `<section class="slide cover"><span class="tab">Veille éditoriale</span><h2>Content, Production, Social media</h2><p class="meta" style="font-size:20px">Du ${esc(fd(e.debut))} au ${esc(fd(e.fin))} · ${e.items.length} actus passées en revue</p></section>`,
+    `<section class="slide"><span class="tab">À retenir</span><h2>Trois sujets qui nous concernent directement</h2><div class="lst" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${top.map(i=>`<div><span class="tag ${esc(i.theme)}">${esc(TH[i.theme])}</span><h3>${esc(i.titre)}</h3><p>${esc(i.angle)}</p></div>`).join('')}</div></section>`,
+    block('Content',pick(i=>i.theme==='content',4)),
+    block('Production · vidéo IA',pick(i=>i.theme==='production'&&i.rub==='Vidéo IA',4)),
+    block('Production · audio et immersif',pick(i=>i.theme==='production'&&i.rub!=='Vidéo IA',4)),
+    block('Social media',pick(i=>i.theme==='social',6)),
+    `<section class="slide"><span class="tab">Actions</span><h2>Ce qu'on fait d'ici la prochaine édition</h2><div class="lst">${(e.actions||[]).map((a,n)=>`<div><h3>${n+1}.</h3><p style="color:var(--ink)">${esc(a.txt)}</p></div>`).join('')}</div></section>`
+  ].join('');
+}
+const sl=$('#slides');
+const cur=()=>Math.round(sl.scrollLeft/sl.clientWidth);
+const count=()=>{$('#dk').textContent=(cur()+1)+' / '+sl.children.length};
+const go=n=>{const t=sl.children[Math.max(0,Math.min(n,sl.children.length-1))];t&&sl.scrollTo({left:t.offsetLeft,behavior:'instant'})};
+function openDeck(){sl.innerHTML=slides();$('#deck').hidden=false;sl.scrollLeft=0;count();try{document.documentElement.requestFullscreen?.().catch(()=>{})}catch(e){}}
+function closeDeck(){$('#deck').hidden=true;try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}if(location.hash==='#presentation')history.replaceState(null,'',' ')}
+$('#present').onclick=openDeck;$('#close').onclick=closeDeck;
+$('#prev').onclick=()=>go(cur()-1);$('#next').onclick=()=>go(cur()+1);
+sl.addEventListener('scroll',count);
+document.addEventListener('keydown',ev=>{if($('#deck').hidden)return;if(ev.key==='ArrowRight'||ev.key===' '||ev.key==='PageDown'){ev.preventDefault();go(cur()+1)}if(ev.key==='ArrowLeft'||ev.key==='PageUp'){ev.preventDefault();go(cur()-1)}if(ev.key==='Escape')closeDeck();});
+
+fetch('editions.json').then(r=>r.json()).then(d=>{
+  EDS=d.sort((a,b)=>b.id.localeCompare(a.id));ED=EDS[0];
+  $('#ed').innerHTML=EDS.map(e=>`<option value="${esc(e.id)}">${e.type==='synthese'?'★ ':''}${esc(e.titre)}</option>`).join('');
+  render();
+  if(location.hash==='#presentation')openDeck();
+}).catch(()=>{$('#meta').textContent="Impossible de charger les éditions."});
+}
+</script>
+
+</body>
+</html>

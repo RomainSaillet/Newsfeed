@@ -1,0 +1,408 @@
+[
+ {
+  "id": "2026-12-04",
+  "titre": "Synthèse · présentation du 4 déc.",
+  "publie": "2026-12-04",
+  "debut": "2026-11-03",
+  "fin": "2026-12-04",
+  "note": "Édition de lancement : période élargie à un mois. Ensuite, une édition chaque matin en semaine et une synthèse la veille de chaque présentation.",
+  "top": [
+   "s1",
+   "c1",
+   "p1"
+  ],
+  "actions": [
+   {
+    "txt": "Exporter les connexions LinkedIn de l'équipe (et des dirigeants suivis) avant le 20 décembre.",
+    "lien": "s1"
+   },
+   {
+    "txt": "Rédiger une règle de transparence IA pour nos contenus : 52 % des équipes B2B n'en ont pas.",
+    "lien": "c1"
+   },
+   {
+    "txt": "Tester Gemini Omni 1.2 et Kling 4.0 Flash sur un format court (teaser Mantu People ou Mantu Talk).",
+    "lien": "p1"
+   },
+   {
+    "txt": "Préparer un angle Novelab sur les lunettes XR grand public (Meta VR Glasses, Android XR) pour 2027.",
+    "lien": "i1"
+   }
+  ],
+  "items": [
+   {
+    "id": "s1",
+    "theme": "social",
+    "rub": "LinkedIn",
+    "date": "2026-12-01",
+    "impact": 3,
+    "titre": "LinkedIn retire e-mails, entreprises et postes de l'export des connexions",
+    "resume": "À partir du 20 décembre 2026, le fichier Connections.csv ne contiendra plus que les noms et liens de profil. LinkedIn présente ce changement comme une mesure de protection de la vie privée.",
+    "angle": "Nos fichiers de contacts presse, clients et talents perdent leur colonne la plus utile. Il reste deux semaines pour exporter.",
+    "source": "TechRadar",
+    "url": "https://www.techradar.com/pro/if-you-havent-downloaded-your-linkedin-connections-yet-do-it-now-on-december-20-your-exported-spreadsheet-will-lose-three-of-its-most-useful-columns-forever"
+   },
+   {
+    "id": "s2",
+    "theme": "social",
+    "rub": "LinkedIn",
+    "date": "2026-11-18",
+    "impact": 1,
+    "titre": "Cartes de visite numériques pour tous les membres LinkedIn",
+    "resume": "Chaque membre peut créer une carte personnalisée, reliée à son profil et ajoutable au portefeuille du téléphone.",
+    "angle": "Utile pour les équipes présentes aux événements Mantu Talk et Le Cercle.",
+    "source": "TechWyse",
+    "url": "https://www.techwyse.com/news/social-media/november-2026-social-media-news-roundup"
+   },
+   {
+    "id": "s3",
+    "theme": "social",
+    "rub": "LinkedIn",
+    "date": "2026-11-10",
+    "impact": 2,
+    "titre": "Tableau de bord analytics unifié sur LinkedIn",
+    "resume": "Nouveau tableau par publication : abonnés gagnés, enregistrements, envois, et vues séparées entre réseau et hors réseau.",
+    "angle": "Permet enfin de mesurer la portée hors réseau de nos posts, l'indicateur clé d'un contenu qui circule.",
+    "source": "PR Daily",
+    "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-65/"
+   },
+   {
+    "id": "s4",
+    "theme": "social",
+    "rub": "LinkedIn",
+    "date": "2026-11-12",
+    "impact": 1,
+    "titre": "Les publicités TV connectée de LinkedIn arrivent au Royaume-Uni",
+    "resume": "Ciblage par secteur, séniorité et fonction sur des inventaires CTV (Paramount+, LG, Titan OS). La France n'est pas encore annoncée.",
+    "angle": "Un signal sur la vidéo B2B en grand format, à suivre pour nos clients.",
+    "source": "TechWyse",
+    "url": "https://www.techwyse.com/news/social-media/november-2026-social-media-news-roundup"
+   },
+   {
+    "id": "s5",
+    "theme": "social",
+    "rub": "TikTok",
+    "date": "2026-11-19",
+    "impact": 2,
+    "titre": "TikTok signale les contenus créés avec ses outils IA",
+    "resume": "Un outil identifie les vidéos créées ou modifiées avec les fonctions IA de TikTok, et une détection de ressemblance (opt-in) se déploie pour les créateurs.",
+    "angle": "La transparence IA devient un standard des plateformes : nos productions IA doivent l'anticiper.",
+    "source": "TechWyse",
+    "url": "https://www.techwyse.com/news/social-media/november-2026-social-media-news-roundup"
+   },
+   {
+    "id": "s6",
+    "theme": "social",
+    "rub": "Meta",
+    "date": "2026-11-28",
+    "impact": 2,
+    "titre": "Content Protection : Meta repère les copies de vidéos de créateurs",
+    "resume": "Instagram et Facebook comparent les vidéos publiées aux contenus des créateurs inscrits. Le créateur peut masquer la copie, ajouter un lien de crédit ou laisser faire.",
+    "angle": "Protection utile pour nos formats vidéo propriétaires (Mantu People).",
+    "source": "Lindsey Gamble",
+    "url": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026"
+   },
+   {
+    "id": "s7",
+    "theme": "social",
+    "rub": "YouTube",
+    "date": "2026-11-28",
+    "impact": 2,
+    "titre": "YouTube intègre le co-visionnage TV dans les vues publiques",
+    "resume": "Les compteurs des vidéos longues, Shorts et lives incluent désormais une estimation des personnes regardant ensemble sur un même téléviseur.",
+    "angle": "Les vues YouTube vont mécaniquement monter : attention aux comparaisons avant / après dans nos bilans.",
+    "source": "Lindsey Gamble",
+    "url": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026"
+   },
+   {
+    "id": "s8",
+    "theme": "social",
+    "rub": "Meta",
+    "date": "2026-11-28",
+    "impact": 1,
+    "titre": "Meta teste « Direct », une messagerie indépendante d'Instagram",
+    "resume": "Application de discussions individuelles et de groupe, utilisable avec ou sans compte Instagram.",
+    "angle": "À surveiller, sans action immédiate.",
+    "source": "Lindsey Gamble",
+    "url": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026"
+   },
+   {
+    "id": "s9",
+    "theme": "social",
+    "rub": "Meta",
+    "date": "2026-11-10",
+    "impact": 1,
+    "titre": "Facebook suspend la mise à jour de ses conditions publicitaires",
+    "resume": "Les critiques craignaient qu'elle autorise l'aspiration des contenus d'entreprises et d'éditeurs. Meta promet de consulter les représentants du secteur avant tout changement.",
+    "angle": "Point de vigilance sur les droits des contenus publiés par nos pages.",
+    "source": "PR Daily",
+    "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-65/"
+   },
+   {
+    "id": "s10",
+    "theme": "social",
+    "rub": "Instagram",
+    "date": "2026-11-10",
+    "impact": 2,
+    "titre": "Instagram mise sur le format long et prépare une app TV",
+    "resume": "Instagram aurait proposé 50 000 à 500 000 $ à des créateurs YouTube pour publier des vidéos longues. Sa direction évoque des contenus épisodiques et une application TV pour les Reels.",
+    "angle": "Le format série courte (épisodes de 3 à 8 min) devient pertinent aussi sur Instagram.",
+    "source": "PR Daily",
+    "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-65/"
+   },
+   {
+    "id": "s11",
+    "theme": "social",
+    "rub": "Pinterest",
+    "date": "2026-11-23",
+    "impact": 1,
+    "titre": "Les campagnes Microsoft Advertising diffusées sur Pinterest",
+    "resume": "Les campagnes éligibles accèdent aux inventaires Pinterest (recherche, fil d'accueil, épingles similaires) avec enchères contextuelles.",
+    "angle": "Peu prioritaire en B2B.",
+    "source": "TechWyse",
+    "url": "https://www.techwyse.com/news/social-media/november-2026-social-media-news-roundup"
+   },
+   {
+    "id": "s12",
+    "theme": "social",
+    "rub": "TikTok",
+    "date": "2026-11-10",
+    "impact": 1,
+    "titre": "TikTok crée un statut Premier Creative Partner",
+    "resume": "Nouveau niveau qui distingue les agences spécialisées en marketing d'influence, production, technologie et mesure.",
+    "angle": "Une piste de certification si l'Agence Mantu développe une offre TikTok.",
+    "source": "TechWyse",
+    "url": "https://www.techwyse.com/news/social-media/november-2026-social-media-news-roundup"
+   },
+   {
+    "id": "c1",
+    "theme": "content",
+    "rub": "Étude",
+    "date": "2026-11-04",
+    "impact": 3,
+    "titre": "Étude CMI 2027 : l'IA accélère le B2B, pas la qualité",
+    "resume": "78 % des marketeurs B2B citent la vitesse comme principal apport de l'IA, 17 % la qualité. 65 % subissent plus de pression à produire, 48 % des contributeurs parlent d'épuisement. 75 % craignent une perte de confiance du public, mais 52 % n'ont aucune politique de transparence IA.",
+    "angle": "Argument fort pour défendre une ligne éditoriale « moins mais mieux » et une charte IA explicite.",
+    "source": "Content Marketing Institute",
+    "url": "https://contentmarketinginstitute.com/press-room/b2b-content-marketing-2027-research-press-announcement"
+   },
+   {
+    "id": "c2",
+    "theme": "content",
+    "rub": "Visibilité IA",
+    "date": "2026-11-26",
+    "impact": 2,
+    "titre": "87 % des entreprises absentes des réponses des IA",
+    "resume": "Selon un benchmark de l'agence NEWMEDIA.COM, la plupart des entreprises américaines bien classées sur Google n'apparaissent pas dans les réponses générées par IA. Méthodologie non publiée.",
+    "angle": "Chiffre fragile, mais le sujet (GEO, être cité par les IA) doit entrer dans notre réflexion éditoriale.",
+    "source": "Agile Brand Guide",
+    "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-27-2026/"
+   },
+   {
+    "id": "c3",
+    "theme": "content",
+    "rub": "Budgets",
+    "date": "2026-11-26",
+    "impact": 2,
+    "titre": "Les CMO consacrent 15,3 % de leur budget à l'IA",
+    "resume": "D'après l'enquête Gartner 2026 citée par Salesbox, les budgets marketing stagnent à 7,8 % du chiffre d'affaires, mais la part dédiée à l'IA atteint 15,3 %.",
+    "angle": "Budget constant, IA en hausse : ce sont les autres postes, dont la production, qui se contractent.",
+    "source": "Agile Brand Guide",
+    "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-27-2026/"
+   },
+   {
+    "id": "c4",
+    "theme": "content",
+    "rub": "Tendance",
+    "date": "2026-11-03",
+    "impact": 2,
+    "titre": "52 % des marketeurs veulent basculer vers la vidéo",
+    "resume": "Chiffre Siege Media relayé par un blog : plus de la moitié des marketeurs prévoient de déplacer leurs dépenses vers la vidéo et le multimédia. Source secondaire.",
+    "angle": "Confirme la place des formats vidéo dans la ligne Mantu.",
+    "source": "Mean CEO",
+    "url": "https://blog.mean.ceo/content-marketing-trends-november-2026/"
+   },
+   {
+    "id": "c5",
+    "theme": "content",
+    "rub": "Diffusion",
+    "date": "2026-11-26",
+    "impact": 1,
+    "titre": "8,5 % des clics payants sont invalides",
+    "resume": "Analyse Lunio de 2,7 milliards de clics : 8,51 % de trafic invalide en moyenne, 32 % de plus pour les campagnes de génération de leads.",
+    "angle": "À garder en tête pour lire les résultats de nos campagnes sponsorisées.",
+    "source": "Agile Brand Guide",
+    "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-27-2026/"
+   },
+   {
+    "id": "p1",
+    "theme": "production",
+    "rub": "Vidéo IA",
+    "date": "2026-11-05",
+    "impact": 3,
+    "titre": "Gemini Omni 1.2 Flash prend la tête des modèles vidéo",
+    "resume": "Clips de 3 à 15 s (extensibles à 30 s), 720p natif, son synchronisé et meilleur lip-sync, édition conversationnelle. Environ 0,07 $/s en 720p. Classé n°1 sur Arena en texte et image vers vidéo.",
+    "angle": "Le meilleur rapport qualité / coût du moment pour des teasers et habillages courts.",
+    "source": "TeamDay",
+    "url": "https://www.teamday.ai/blog/best-ai-video-models-2026"
+   },
+   {
+    "id": "p2",
+    "theme": "production",
+    "rub": "Vidéo IA",
+    "date": "2026-12-03",
+    "impact": 2,
+    "titre": "Google consolide : Omni 1.1 bascule sur 1.2, Veo 3.1 quitte Flow",
+    "resume": "Depuis le 3 décembre, les appels à Omni 1.1 passent sur la 1.2 et sont facturés au nouveau tarif. Flow retire Veo 3.1 Fast et Quality le 5 décembre.",
+    "angle": "Vérifier les projets en cours qui reposent sur Veo 3.1 dans Flow.",
+    "source": "OCDevel",
+    "url": "https://ocdevel.com/mlg/mla-26"
+   },
+   {
+    "id": "p3",
+    "theme": "production",
+    "rub": "Vidéo IA",
+    "date": "2026-11-28",
+    "impact": 2,
+    "titre": "Wan 3.0 (Alibaba) en tête du classement vidéo avec son",
+    "resume": "Jusqu'à 30 s en 1080p, environ 0,08 $/s en 720p. N°1 du classement Artificial Analysis au 28 novembre. Contrairement aux versions précédentes, le modèle n'est plus ouvert.",
+    "angle": "Le top 10 tient en 40 points d'écart : le choix d'outil se fait sur le coût et le workflow, plus sur la qualité brute.",
+    "source": "TeamDay",
+    "url": "https://www.teamday.ai/blog/best-ai-video-models-2026"
+   },
+   {
+    "id": "p4",
+    "theme": "production",
+    "rub": "Vidéo IA",
+    "date": "2026-11",
+    "impact": 2,
+    "titre": "Runway devient une plateforme multi-modèles",
+    "resume": "L'API Runway revend désormais Veo, Kling 3 et 4, Seedance, Wan 3 et Omni, et remplace ses abonnements illimités par une facturation à l'usage. Kling 4.0 Flash y coûte environ 0,09 $/s.",
+    "angle": "Un seul outil pour comparer les modèles sur un même brief : à considérer pour l'équipe production.",
+    "source": "OCDevel",
+    "url": "https://ocdevel.com/mlg/mla-26"
+   },
+   {
+    "id": "p5",
+    "theme": "production",
+    "rub": "Vidéo IA",
+    "date": "2026-11",
+    "impact": 1,
+    "titre": "HeyGen lance Video 1 et des avatars en 175 langues",
+    "resume": "Video 1, basé sur MiniMax H3, coûte environ 2,40 $ la minute en 1080p. Avatar 5 crée un double numérique à partir de 15 s de webcam (annonce de l'éditeur).",
+    "angle": "Déclinaisons multilingues de messages internes : intéressant, mais sensible côté marque employeur.",
+    "source": "OCDevel",
+    "url": "https://ocdevel.com/mlg/mla-26"
+   },
+   {
+    "id": "a1",
+    "theme": "production",
+    "rub": "Audio",
+    "date": "2026-11-20",
+    "impact": 3,
+    "titre": "Les podcasts vidéo arrivent sur Apple TV",
+    "resume": "Apple diffuse les podcasts vidéo sur Apple TV et indique que le nombre d'émissions publiant en vidéo a plus que doublé en trois mois. L'audio reste sur Apple Podcasts.",
+    "angle": "Le podcast filmé devient la norme : tout projet audio Mantu doit prévoir une captation vidéo.",
+    "source": "Into The Podverse",
+    "url": "https://intothepodverse.substack.com/p/this-week-in-the-podverse-november-b06"
+   },
+   {
+    "id": "a2",
+    "theme": "production",
+    "rub": "Audio",
+    "date": "2026-11",
+    "impact": 1,
+    "titre": "Une agence RP rachète le podcast Entrepreneurs On Fire",
+    "resume": "Pathos Communications rachète l'émission de John Lee Dumas pour jusqu'à 9 M$. Le podcast aurait généré 1,1 M$ de revenus en 2025.",
+    "angle": "Les agences de communication achètent des médias : le podcast comme actif de marque.",
+    "source": "Into The Podverse",
+    "url": "https://intothepodverse.substack.com/p/this-week-in-the-podverse-november-b06"
+   },
+   {
+    "id": "a3",
+    "theme": "production",
+    "rub": "Audio",
+    "date": "2026-11",
+    "impact": 1,
+    "titre": "Six hébergeurs s'unissent contre les copies de podcasts",
+    "resume": "RSS.com, Spreaker, Transistor, Captivate, Blubrry et RedCircle signent un code de conduite : respect de la balise podcast:locked, alerte au créateur, monétisation gelée jusqu'à vérification.",
+    "angle": "Vérifier que nos flux utilisent la balise podcast:locked.",
+    "source": "Into The Podverse",
+    "url": "https://intothepodverse.substack.com/p/this-week-in-the-podverse-november-b06"
+   },
+   {
+    "id": "a4",
+    "theme": "production",
+    "rub": "Audio",
+    "date": "2026-11",
+    "impact": 1,
+    "titre": "2 000 podcasts générés par IA chaque jour",
+    "resume": "Le réseau Beatline Sports publierait plus de 2 000 épisodes IA par jour, avec voix de synthèse et erreurs factuelles. Chiffre non vérifié.",
+    "angle": "Le volume IA sature les annuaires : la voix humaine et l'incarnation deviennent un différenciateur.",
+    "source": "Into The Podverse",
+    "url": "https://intothepodverse.substack.com/p/this-week-in-the-podverse-november-b06"
+   },
+   {
+    "id": "i1",
+    "theme": "production",
+    "rub": "Immersif",
+    "date": "2026-11-05",
+    "impact": 2,
+    "titre": "Meta VR Glasses : 1 299 $, lancement au printemps 2027",
+    "resume": "Lunettes VR légères (100 g) reliées à un boîtier de 300 g, écran micro-OLED 5K, plus de 75 jeux au lancement, verres correcteurs Zenni à moins de 100 $.",
+    "angle": "Le casque devient lunettes : un argument pour les projets Novelab grand public en 2027.",
+    "source": "TechRadar",
+    "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/i-spent-a-morning-with-meta-vr-glasses-and-wish-i-never-had-to-take-them-off"
+   },
+   {
+    "id": "i2",
+    "theme": "production",
+    "rub": "Immersif",
+    "date": "2026-11-10",
+    "impact": 2,
+    "titre": "Meta arrête les évolutions des Quest 2 et Quest Pro",
+    "resume": "Plus de nouvelles fonctions après Horizon OS v213 (mars 2027), et plus aucune app acceptée pour ces casques après décembre 2027. Environ 25 millions de Quest 2 vendus.",
+    "angle": "Les expériences clients livrées sur Quest 2 ont une date de fin : à anticiper avec eux.",
+    "source": "Skarredghost",
+    "url": "https://skarredghost.com/2026/11/10/samsung-glasses-pico-space-pro/"
+   },
+   {
+    "id": "i3",
+    "theme": "production",
+    "rub": "Immersif",
+    "date": "2026-11-12",
+    "impact": 1,
+    "titre": "Premières lunettes Android XR en précommande",
+    "resume": "Warby Parker ouvre les précommandes de ses lunettes Android XR (audio, sans écran) avec livraison pour les fêtes. Gentle Monster vise décembre.",
+    "angle": "L'IA portée sur le visage arrive par les lunetiers, pas par la tech.",
+    "source": "Skarredghost",
+    "url": "https://skarredghost.com/2026/11/10/samsung-glasses-pico-space-pro/"
+   },
+   {
+    "id": "i4",
+    "theme": "production",
+    "rub": "Immersif",
+    "date": "2026-12-02",
+    "impact": 1,
+    "titre": "Pico lance le Space Pro, casque de réalité mixte haut de gamme",
+    "resume": "L'ex-projet Swan de ByteDance vise le segment de l'Apple Vision Pro, à plus de 2 000 $ selon la presse spécialisée.",
+    "angle": "Plus de concurrence en réalité mixte professionnelle.",
+    "source": "Skarredghost",
+    "url": "https://skarredghost.com/2026/11/10/samsung-glasses-pico-space-pro/"
+   },
+   {
+    "id": "i5",
+    "theme": "production",
+    "rub": "Immersif",
+    "date": "2026-11-05",
+    "impact": 1,
+    "titre": "YouTube prépare une refonte de son app immersive sur Quest",
+    "resume": "Barre de contrôle façon Horizon OS, fenêtre de navigation à côté de la vidéo, clavier virtuel Meta. En développement.",
+    "angle": "La vidéo 360 et spatiale sur YouTube va gagner en confort de visionnage.",
+    "source": "UploadVR",
+    "url": "https://www.uploadvr.com/youtube-could-be-getting-a-major-redesign-on-quest-vr-glasses/"
+   }
+  ],
+  "type": "synthese"
+ }
+]
